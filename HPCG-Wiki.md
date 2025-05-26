@@ -8,5 +8,5 @@
 ## 📦 파일 목록
 
 * 1주차 : Attributes
-* 2주차 : CopyPoints Methods
+* 2주차 : [CopyPoints Methods](https://github.com/kyungmin-kim/Houdini/issues/1)
 
