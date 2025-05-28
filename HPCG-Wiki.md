@@ -7,6 +7,6 @@
 
 ## 📦 파일 목록
 
-* 1주차 : Attributes
+* 1주차 : [Attributes and Solver](https://github.com/kyungmin-kim/Houdini/issues/2)
 * 2주차 : [CopyPoints Methods](https://github.com/kyungmin-kim/Houdini/issues/1)
 
